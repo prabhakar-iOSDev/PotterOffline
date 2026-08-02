@@ -1,0 +1,33 @@
+# Xcode / Swift
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.m
+*.mm
+*.h
+*.pch
+build/
+dist/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods (not used, but keep the repo clean)
+Pods/
+
+# macOS
+.DS_Store
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code Injection
+iOSInjectionProject/
