@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f17">
+<title>EPAM iOS Interview Prep — Senior Software Engineer</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">🎯</div>
+    <div>
+      <div class="brand-title">EPAM iOS Interview Prep</div>
+      <div class="brand-sub">Senior Software Engineer · iOS</div>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button class="icon-btn" id="searchBtn" title="Search all questions">🔍</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar">
+    <a class="nav-item" data-view="dashboard"><span class="nav-ico">📊</span> Dashboard</a>
+    <a class="nav-item" data-view="practice"><span class="nav-ico">✅</span> Practice Quiz</a>
+    <a class="nav-item" data-view="study"><span class="nav-ico">📖</span> Study Bank</a>
+    <a class="nav-item" data-view="mock"><span class="nav-ico">🎤</span> Mock Interview</a>
+    <a class="nav-item" data-view="guide"><span class="nav-ico">🗺️</span> Game Plan</a>
+    <a class="nav-item" data-view="bookmarks"><span class="nav-ico">🔖</span> Bookmarks</a>
+    <div class="nav-section">Categories</div>
+    <div id="categoryNav"></div>
+    <div class="sidebar-foot">
+      <button class="ghost-btn" id="resetBtn">Reset progress</button>
+      <div class="sidebar-note">Built from EPAM interview research · works offline</div>
+    </div>
+  </nav>
+
+  <main class="content" id="content"></main>
+</div>
+
+<div class="search-overlay" id="searchOverlay" hidden>
+  <div class="search-box">
+    <input id="searchInput" type="text" placeholder="Search all questions… e.g. 'retain cycle', 'actors', 'frame vs bounds'">
+    <button class="icon-btn" id="searchClose">✕</button>
+  </div>
+  <div class="search-results" id="searchResults"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="data/categories.js"></script>
+<script src="data/swift.js"></script>
+<script src="data/memory.js"></script>
+<script src="data/concurrency.js"></script>
+<script src="data/uikit.js"></script>
+<script src="data/architecture.js"></script>
+<script src="data/networking.js"></script>
+<script src="data/performance.js"></script>
+<script src="data/algorithms.js"></script>
+<script src="data/systemdesign.js"></script>
+<script src="data/process.js"></script>
+<script src="data/behavioral.js"></script>
+<script src="guide.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
